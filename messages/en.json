@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "title": "Seal Logistics | Warehouse & Freight Forwarding in Miami",
+    "description": "Miami warehouse, freight forwarder and shipping company since 2015. We receive, store, consolidate and ship your cargo by air and ocean from Miami, FL 33166."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "howItWorks": "How it works",
+    "about": "About",
+    "contact": "Contact",
+    "getQuote": "Get a quote",
+    "openMenu": "Open menu",
+    "menuTitle": "Menu",
+    "switchLanguage": "Cambiar a español"
+  },
+  "hero": {
+    "badge": "Miami, Florida · Since 2015",
+    "title": "Your warehouse and freight forwarder in Miami.",
+    "subtitle": "We receive, store, consolidate and ship your cargo by air or ocean. One team in Miami, from our dock to its destination.",
+    "cta": "Get a quote",
+    "secondaryCta": "See our services",
+    "features": {
+      "warehouse": "Warehouse in Miami",
+      "modes": "Air and ocean",
+      "bilingual": "English and Spanish"
+    },
+    "map": {
+      "label": "Map of shipping routes leaving from Miami",
+      "caption": "Everything ships from Miami",
+      "panama": "Panama",
+      "southAmerica": "South America",
+      "europe": "Europe",
+      "asia": "Asia"
+    }
+  },
+  "services": {
+    "badge": "Our services",
+    "title": "One building. Every step of the shipment.",
+    "subtitle": "Send your cargo to our Miami warehouse and leave the rest of the move to us.",
+    "cta": "Request a quote",
+    "items": {
+      "warehousing": {
+        "title": "Warehousing",
+        "description": "We receive, check and store your cargo at our Miami warehouse until you're ready to move it."
+      },
+      "forwarding": {
+        "title": "Freight forwarding",
+        "description": "We book the space, prepare the shipping paperwork and coordinate customs with licensed brokers."
+      },
+      "air": {
+        "title": "Air freight",
+        "description": "For urgent, light or high-value cargo that needs to arrive soon."
+      },
+      "ocean": {
+        "title": "Ocean freight",
+        "description": "Full containers or shared space for heavy, bulky or planned shipments."
+      },
+      "consolidation": {
+        "title": "Consolidation",
+        "description": "Buying from several suppliers? We group everything into a single shipment."
+      },
+      "delivery": {
+        "title": "Shipping & delivery",
+        "description": "We dispatch from our dock and coordinate delivery to the final address."
+      }
+    }
+  },
+  "howItWorks": {
+    "badge": "Simple process",
+    "title": "How it works.",
+    "subtitle": "Five steps from your first message to delivery.",
+    "cta": "Start with a quote",
+    "steps": {
+      "quote": {
+        "title": "Tell us what you're shipping",
+        "description": "Origin, destination, weight and size. We reply with a quote."
+      },
+      "receive": {
+        "title": "We receive it in Miami",
+        "description": "Your suppliers deliver to our warehouse and we check every piece in."
+      },
+      "consolidate": {
+        "title": "We store and consolidate",
+        "description": "We hold your cargo and group it into one shipment."
+      },
+      "ship": {
+        "title": "We ship it",
+        "description": "By air or ocean, with the paperwork ready before departure."
+      },
+      "deliver": {
+        "title": "It gets delivered",
+        "description": "We coordinate the last stretch to the final address."
+      }
+    }
+  },
+  "about": {
+    "badge": "About us",
+    "sinceLabel": "Since",
+    "title": "Founded in 2015. Based in Miami.",
+    "body": "Seal Logistics opened in 2015 to do one job well: move cargo through Miami without passing it from company to company. We are the warehouse that receives it, the forwarder that books it and the team that ships it.",
+    "points": {
+      "miami": {
+        "title": "100% in Miami",
+        "description": "Our warehouse and our team are here, in ZIP code 33166."
+      },
+      "single": {
+        "title": "One company to call",
+        "description": "Storage, forwarding and shipping are handled by the same people."
+      },
+      "bilingual": {
+        "title": "We speak your language",
+        "description": "Write to us in English or Spanish."
+      }
+    }
+  },
+  "contact": {
+    "badge": "Contact",
+    "title": "Tell us about your shipment.",
+    "subtitle": "The more you tell us about the cargo, the more accurate your quote.",
+    "form": {
+      "fullName": "Full name",
+      "fullNamePlaceholder": "Alex Morgan",
+      "company": "Company",
+      "companyPlaceholder": "Your company",
+      "email": "Email",
+      "emailPlaceholder": "you@company.com",
+      "phone": "Phone / WhatsApp",
+      "phonePlaceholder": "+1 305 555 0100",
+      "service": "Service",
+      "notSure": "Not sure yet",
+      "destination": "Destination",
+      "destinationPlaceholder": "City and country",
+      "message": "What are you shipping?",
+      "messagePlaceholder": "Type of cargo, weight, dimensions and when it needs to arrive.",
+      "consent": "I have read the",
+      "privacyPolicy": "privacy policy",
+      "consentEnd": "and agree to be contacted.",
+      "submit": "Send message",
+      "sending": "Sending…"
+    },
+    "errors": {
+      "fullName": "Enter your name.",
+      "email": "Enter a valid email address.",
+      "phone": "Enter a valid phone number.",
+      "destination": "Tell us where the cargo is going.",
+      "message": "Add a few more details (at least 10 characters).",
+      "consent": "Accept the privacy policy to continue."
+    },
+    "success": {
+      "title": "Message sent",
+      "message": "We have your request and will reply by email or phone.",
+      "another": "Send another message"
+    },
+    "error": "Your message was not sent. Try again or write to {email}.",
+    "info": {
+      "title": "Contact us directly",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Warehouse and office",
+      "directions": "Get directions",
+      "mapTitle": "Map showing Seal Logistics in Miami"
+    }
+  },
+  "footer": {
+    "description": "Warehouse, freight forwarding and shipping from Miami, Florida. Since 2015.",
+    "services": "Services",
+    "company": "Company",
+    "contact": "Contact",
+    "privacy": "Privacy policy",
+    "rights": "All rights reserved.",
+    "since": "Miami, Florida · Since 2015"
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "description": "How Seal Logistics uses the information you send through this website.",
+    "updated": "Last updated: December 22, 2026",
+    "sections": {
+      "collect": {
+        "title": "What we collect",
+        "body": "Only what you type into the contact form: your name, company, email, phone number, destination, the service you need and your message."
+      },
+      "use": {
+        "title": "What we use it for",
+        "body": "To answer your request, prepare your quote and coordinate your shipment if you hire us."
+      },
+      "share": {
+        "title": "Who receives it",
+        "body": "Your message reaches us through an email delivery provider. If you hire us, we share the shipment details needed with carriers, customs brokers and authorities. We do not sell your information."
+      },
+      "third": {
+        "title": "Maps and cookies",
+        "body": "This site uses a cookie to remember your language. The maps are loaded from Google and CARTO, which receive technical data such as your IP address when they load."
+      },
+      "rights": {
+        "title": "Your choices",
+        "body": "To see, correct or delete the information you sent us, write to {email}."
+      }
+    }
+  },
+  "notFound": {
+    "title": "We can't find that page",
+    "description": "The address may be wrong or the page may have moved.",
+    "cta": "Go to the home page"
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "title": "Seal Logistics | Almacén y freight forwarder en Miami",
+    "description": "Almacén, freight forwarder y envíos en Miami desde 2015. Recibimos, guardamos, consolidamos y enviamos tu carga por aire y mar desde Miami, FL 33166."
+  },
+  "nav": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "howItWorks": "Cómo funciona",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "getQuote": "Cotizar",
+    "openMenu": "Abrir menú",
+    "menuTitle": "Menú",
+    "switchLanguage": "Switch to English"
+  },
+  "hero": {
+    "badge": "Miami, Florida · Desde 2015",
+    "title": "Tu almacén y freight forwarder en Miami.",
+    "subtitle": "Recibimos, guardamos, consolidamos y enviamos tu carga por aire o mar. Un solo equipo en Miami, desde nuestro almacén hasta su destino.",
+    "cta": "Cotizar envío",
+    "secondaryCta": "Ver servicios",
+    "features": {
+      "warehouse": "Almacén en Miami",
+      "modes": "Aéreo y marítimo",
+      "bilingual": "Español e inglés"
+    },
+    "map": {
+      "label": "Mapa de rutas de envío que salen de Miami",
+      "caption": "Todo sale desde Miami",
+      "panama": "Panamá",
+      "southAmerica": "Sudamérica",
+      "europe": "Europa",
+      "asia": "Asia"
+    }
+  },
+  "services": {
+    "badge": "Nuestros servicios",
+    "title": "Un solo lugar para cada paso del envío.",
+    "subtitle": "Manda tu carga a nuestro almacén en Miami y nosotros nos ocupamos del resto.",
+    "cta": "Pedir cotización",
+    "items": {
+      "warehousing": {
+        "title": "Almacenaje",
+        "description": "Recibimos, revisamos y guardamos tu carga en nuestro almacén de Miami hasta que decidas moverla."
+      },
+      "forwarding": {
+        "title": "Freight forwarding",
+        "description": "Reservamos el espacio, preparamos los documentos y coordinamos la aduana con agentes licenciados."
+      },
+      "air": {
+        "title": "Carga aérea",
+        "description": "Para carga urgente, liviana o de alto valor que debe llegar pronto."
+      },
+      "ocean": {
+        "title": "Carga marítima",
+        "description": "Contenedor completo o espacio compartido para carga pesada, voluminosa o planificada."
+      },
+      "consolidation": {
+        "title": "Consolidación",
+        "description": "¿Compras a varios proveedores? Juntamos todo en un solo embarque."
+      },
+      "delivery": {
+        "title": "Envío y entrega",
+        "description": "Despachamos desde nuestro almacén y coordinamos la entrega en la dirección final."
+      }
+    }
+  },
+  "howItWorks": {
+    "badge": "Proceso simple",
+    "title": "Cómo funciona.",
+    "subtitle": "Cinco pasos desde tu primer mensaje hasta la entrega.",
+    "cta": "Empezar con una cotización",
+    "steps": {
+      "quote": {
+        "title": "Cuéntanos qué envías",
+        "description": "Origen, destino, peso y medidas. Te respondemos con una cotización."
+      },
+      "receive": {
+        "title": "Lo recibimos en Miami",
+        "description": "Tus proveedores entregan en nuestro almacén y revisamos cada bulto."
+      },
+      "consolidate": {
+        "title": "Guardamos y consolidamos",
+        "description": "Cuidamos tu carga y la juntamos en un solo embarque."
+      },
+      "ship": {
+        "title": "Lo enviamos",
+        "description": "Por aire o mar, con los documentos listos antes de salir."
+      },
+      "deliver": {
+        "title": "Llega a su destino",
+        "description": "Coordinamos el último tramo hasta la dirección final."
+      }
+    }
+  },
+  "about": {
+    "badge": "Nosotros",
+    "sinceLabel": "Desde",
+    "title": "Fundada en 2015. Con base en Miami.",
+    "body": "Seal Logistics nació en 2015 para hacer bien una sola cosa: mover carga por Miami sin pasarla de empresa en empresa. Somos el almacén que la recibe, el forwarder que la reserva y el equipo que la envía.",
+    "points": {
+      "miami": {
+        "title": "100% en Miami",
+        "description": "Nuestro almacén y nuestro equipo están aquí, en el código postal 33166."
+      },
+      "single": {
+        "title": "Una sola empresa",
+        "description": "El almacenaje, el forwarding y el envío los maneja la misma gente."
+      },
+      "bilingual": {
+        "title": "Hablamos tu idioma",
+        "description": "Escríbenos en español o en inglés."
+      }
+    }
+  },
+  "contact": {
+    "badge": "Contacto",
+    "title": "Cuéntanos sobre tu envío.",
+    "subtitle": "Mientras más nos digas de la carga, más exacta será tu cotización.",
+    "form": {
+      "fullName": "Nombre completo",
+      "fullNamePlaceholder": "Alex Morales",
+      "company": "Empresa",
+      "companyPlaceholder": "Tu empresa",
+      "email": "Correo",
+      "emailPlaceholder": "tu@empresa.com",
+      "phone": "Teléfono / WhatsApp",
+      "phonePlaceholder": "+1 305 555 0100",
+      "service": "Servicio",
+      "notSure": "Aún no lo sé",
+      "destination": "Destino",
+      "destinationPlaceholder": "Ciudad y país",
+      "message": "¿Qué vas a enviar?",
+      "messagePlaceholder": "Tipo de carga, peso, medidas y para cuándo la necesitas.",
+      "consent": "Leí la",
+      "privacyPolicy": "política de privacidad",
+      "consentEnd": "y acepto que me contacten.",
+      "submit": "Enviar mensaje",
+      "sending": "Enviando…"
+    },
+    "errors": {
+      "fullName": "Escribe tu nombre.",
+      "email": "Escribe un correo válido.",
+      "phone": "Escribe un teléfono válido.",
+      "destination": "Dinos a dónde va la carga.",
+      "message": "Agrega más detalles (al menos 10 caracteres).",
+      "consent": "Acepta la política de privacidad para continuar."
+    },
+    "success": {
+      "title": "Mensaje enviado",
+      "message": "Recibimos tu solicitud y te responderemos por correo o teléfono.",
+      "another": "Enviar otro mensaje"
+    },
+    "error": "Tu mensaje no se envió. Inténtalo de nuevo o escribe a {email}.",
+    "info": {
+      "title": "Contacto directo",
+      "email": "Correo",
+      "phone": "Teléfono",
+      "address": "Almacén y oficina",
+      "directions": "Cómo llegar",
+      "mapTitle": "Mapa con la ubicación de Seal Logistics en Miami"
+    }
+  },
+  "footer": {
+    "description": "Almacén, freight forwarding y envíos desde Miami, Florida. Desde 2015.",
+    "services": "Servicios",
+    "company": "Empresa",
+    "contact": "Contacto",
+    "privacy": "Política de privacidad",
+    "rights": "Todos los derechos reservados.",
+    "since": "Miami, Florida · Desde 2015"
+  },
+  "privacy": {
+    "title": "Política de privacidad",
+    "description": "Cómo usa Seal Logistics la información que envías por este sitio.",
+    "updated": "Última actualización: 22 de diciembre de 2026",
+    "sections": {
+      "collect": {
+        "title": "Qué datos recibimos",
+        "body": "Solo lo que escribes en el formulario: nombre, empresa, correo, teléfono, destino, el servicio que necesitas y tu mensaje."
+      },
+      "use": {
+        "title": "Para qué los usamos",
+        "body": "Para responder tu solicitud, preparar tu cotización y coordinar tu envío si nos contratas."
+      },
+      "share": {
+        "title": "Quién los recibe",
+        "body": "Tu mensaje nos llega a través de un proveedor de envío de correos. Si nos contratas, compartimos los datos necesarios del envío con transportistas, agentes de aduana y autoridades. No vendemos tu información."
+      },
+      "third": {
+        "title": "Mapas y cookies",
+        "body": "Este sitio usa una cookie para recordar tu idioma. Los mapas se cargan desde Google y CARTO, que reciben datos técnicos como tu dirección IP al cargarse."
+      },
+      "rights": {
+        "title": "Tus opciones",
+        "body": "Para ver, corregir o borrar la información que nos enviaste, escribe a {email}."
+      }
+    }
+  },
+  "notFound": {
+    "title": "No encontramos esa página",
+    "description": "La dirección puede estar mal escrita o la página cambió de lugar.",
+    "cta": "Ir al inicio"
+  }
+}
